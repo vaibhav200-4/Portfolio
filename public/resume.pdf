@@ -1,0 +1,87 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 5380 >>
+stream
+BT /F2 20 Tf 0.08 0.08 0.08 rg 48.0 755.0 Td (VAIBHAV SONI) Tj ET
+BT /F1 9.5 Tf 0.35 0.33 0.30 rg 48.0 739.0 Td (AI/ML & Generative AI Engineer  |  vaibhavsoni2004v@gmail.com) Tj ET
+BT /F1 8 Tf 0.35 0.33 0.30 rg 48.0 727.0 Td (GitHub: github.com/vaibhav200-4  |  LinkedIn: linkedin.com/in/vaibhav-soni-999816274  |  Kaggle: kaggle.com/vaibhavsoni11121) Tj ET
+0.81 0.78 0.73 RG 0.6 w 48 713.0 m 564 713.0 l S
+BT /F1 9 Tf 0.08 0.08 0.08 rg 48.0 700.0 Td (Building intelligent systems. Turning ideas into AI-powered solutions. Aspiring AI/ML and) Tj ET
+BT /F1 9 Tf 0.08 0.08 0.08 rg 48.0 688.0 Td (Generative AI engineer passionate about building intelligent applications, AI agents, RAG) Tj ET
+BT /F1 9 Tf 0.08 0.08 0.08 rg 48.0 676.0 Td (systems and real-world machine learning solutions.) Tj ET
+BT /F2 9.5 Tf 0.78 0.39 0.23 rg 48.0 656.0 Td (EDUCATION) Tj ET
+0.81 0.78 0.73 RG 0.6 w 48 648.0 m 564 648.0 l S
+BT /F2 9.5 Tf 0.08 0.08 0.08 rg 48.0 635.0 Td (B.Tech in Computer Science \(Data Science\)  --  CGPA: 9.0) Tj ET
+BT /F1 8.8 Tf 0.35 0.33 0.30 rg 48.0 623.0 Td (IES IPS Academy, Indore  \(2023 - Present\)) Tj ET
+BT /F2 9.5 Tf 0.78 0.39 0.23 rg 48.0 607.0 Td (EXPERIENCE) Tj ET
+0.81 0.78 0.73 RG 0.6 w 48 599.0 m 564 599.0 l S
+BT /F2 9.3 Tf 0.08 0.08 0.08 rg 48.0 586.0 Td (OneTab AI -- AI Intern \(August 2026 - September 2026\)) Tj ET
+BT /F1 8.6 Tf 0.16 0.16 0.16 rg 56.0 574.5 Td (- Worked on ML, NLP and Generative AI workflows.) Tj ET
+BT /F1 8.6 Tf 0.16 0.16 0.16 rg 56.0 563.5 Td (- Applied preprocessing, model experimentation and prompt engineering.) Tj ET
+BT /F2 9.3 Tf 0.08 0.08 0.08 rg 48.0 549.5 Td (TESRECO Technologies -- AI/ML Intern \(June 2026 - August 2026\)) Tj ET
+BT /F1 8.6 Tf 0.16 0.16 0.16 rg 56.0 538.0 Td (- Developed an AI code review tool using ML and NLP.) Tj ET
+BT /F1 8.6 Tf 0.16 0.16 0.16 rg 56.0 527.0 Td (- Built NLP-ready datasets from open-source Python repositories.) Tj ET
+BT /F2 9.3 Tf 0.08 0.08 0.08 rg 48.0 513.0 Td (Infosys Virtual Internship 6.0 -- ML Intern \(February 2026 - April 2026\)) Tj ET
+BT /F1 8.6 Tf 0.16 0.16 0.16 rg 56.0 501.5 Td (- Developed EPL points tally and top-scorer prediction models.) Tj ET
+BT /F2 9.5 Tf 0.78 0.39 0.23 rg 48.0 479.5 Td (FEATURED PROJECTS) Tj ET
+0.81 0.78 0.73 RG 0.6 w 48 471.5 m 564 471.5 l S
+BT /F2 9.2 Tf 0.08 0.08 0.08 rg 48.0 458.5 Td (HealthPulse -- Digital Healthcare Platform) Tj ET
+BT /F1 8.4 Tf 0.16 0.16 0.16 rg 56.0 447.5 Td (Digital healthcare platform featuring appointment booking, medical records, prescription) Tj ET
+BT /F1 8.4 Tf 0.16 0.16 0.16 rg 56.0 437.0 Td (management, scheduling and role-based authentication. [React, FastAPI, Supabase, Google) Tj ET
+BT /F1 8.4 Tf 0.16 0.16 0.16 rg 56.0 426.5 Td (Gemini, Pinecone, n8n, Telegram]) Tj ET
+BT /F2 9.2 Tf 0.08 0.08 0.08 rg 48.0 413.5 Td (CarbonVault -- AI-Powered Carbon Credit Marketplace) Tj ET
+BT /F1 8.4 Tf 0.16 0.16 0.16 rg 56.0 402.5 Td (Platform featuring carbon asset management, ESG reporting, AI-powered fraud detection and) Tj ET
+BT /F1 8.4 Tf 0.16 0.16 0.16 rg 56.0 392.0 Td (satellite imagery analysis using NDVI and LST.) Tj ET
+BT /F2 9.2 Tf 0.08 0.08 0.08 rg 48.0 379.0 Td (AI-Powered GDPR Compliance Checker) Tj ET
+BT /F1 8.4 Tf 0.16 0.16 0.16 rg 56.0 368.0 Td (RAG-based compliance analysis system using Pinecone and LLM reasoning to analyze 99 GDPR) Tj ET
+BT /F1 8.4 Tf 0.16 0.16 0.16 rg 56.0 357.5 Td (articles and 337 compliance obligations.) Tj ET
+BT /F2 9.2 Tf 0.08 0.08 0.08 rg 48.0 344.5 Td (YouTube AI Assistant) Tj ET
+BT /F1 8.4 Tf 0.16 0.16 0.16 rg 56.0 333.5 Td (Multilingual AI-powered YouTube assistant using RAG, FAISS, LangChain and LLMs supporting) Tj ET
+BT /F1 8.4 Tf 0.16 0.16 0.16 rg 56.0 323.0 Td (English, Hindi and Hinglish.) Tj ET
+BT /F2 9.2 Tf 0.08 0.08 0.08 rg 48.0 310.0 Td (AI-Driven Kochi Metro Rail Scheduling) Tj ET
+BT /F1 8.4 Tf 0.16 0.16 0.16 rg 56.0 299.0 Td (Predictive analytics-based system for intelligent metro scheduling and operational planning.) Tj ET
+BT /F2 9.5 Tf 0.78 0.39 0.23 rg 48.0 278.0 Td (TECHNICAL SKILLS) Tj ET
+0.81 0.78 0.73 RG 0.6 w 48 270.0 m 564 270.0 l S
+BT /F1 8.5 Tf 0.08 0.08 0.08 rg 48.0 257.0 Td (Languages: Python, C, C++, SQL) Tj ET
+BT /F1 8.5 Tf 0.08 0.08 0.08 rg 48.0 246.0 Td (AI/ML: Machine Learning, Deep Learning, NLP, Transformers, Computer Vision) Tj ET
+BT /F1 8.5 Tf 0.08 0.08 0.08 rg 48.0 235.0 Td (Generative AI: LLMs, RAG, LangChain, FAISS, Hugging Face, Prompt Engineering) Tj ET
+BT /F1 8.5 Tf 0.08 0.08 0.08 rg 48.0 224.0 Td (Frameworks: PyTorch, TensorFlow, Scikit-learn, FastAPI, Flask) Tj ET
+BT /F1 8.5 Tf 0.08 0.08 0.08 rg 48.0 213.0 Td (Tools & Databases: PostgreSQL, AWS, Docker, Git, Pinecone, Google Gemini, n8n) Tj ET
+BT /F2 9.5 Tf 0.78 0.39 0.23 rg 48.0 194.0 Td (ACHIEVEMENTS & PUBLICATIONS) Tj ET
+0.81 0.78 0.73 RG 0.6 w 48 186.0 m 564 186.0 l S
+BT /F1 8.5 Tf 0.16 0.16 0.16 rg 54.0 173.0 Td (- Finalist -- Smart India Hackathon 2025 | 5+ National-Level Hackathons | Google Cloud Arcade) Tj ET
+BT /F1 8.5 Tf 0.16 0.16 0.16 rg 54.0 162.5 Td (Champion) Tj ET
+BT /F1 8.5 Tf 0.16 0.16 0.16 rg 54.0 152.0 Td (- Sustainable Waste Management in Indore -- Presented at ICSG Summit, IIM Bodh Gaya) Tj ET
+BT /F1 8.5 Tf 0.16 0.16 0.16 rg 54.0 141.5 Td (- AI-Enhanced Intelligent Attendance Management Framework -- Published in Indian Journal of) Tj ET
+BT /F1 8.5 Tf 0.16 0.16 0.16 rg 54.0 131.0 Td (Natural Sciences) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000005683 00000 n 
+0000005753 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5828
+%%EOF
